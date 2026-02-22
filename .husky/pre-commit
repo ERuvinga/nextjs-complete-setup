@@ -1,0 +1,11 @@
+# testing and formating changes
+echo "⭕ Test, clean, format, checking..."
+# start a lint and Format Project
+
+npx lint-staged
+echo "✅ sucess::lint checks passed and "
+
+# messages and branchs names
+echo "✅ name Branch and, format of Commits mesages"
+
+echo "🚀 Clean code, commit(s) created and validated"

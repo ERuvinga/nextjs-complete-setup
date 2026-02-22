@@ -1,0 +1,265 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*Include polices*/
+@layer base {
+  @font-face {
+    font-family: 'Pop_Black';
+    src: url(/fonts/Pop_Black.ttf);
+  }
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 0 0% 3.9%;
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 3.9%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 3.9%;
+    --primary: 0 0% 9%;
+    --primary-foreground: 0 0% 98%;
+    --secondary: 0 0% 96.1%;
+    --secondary-foreground: 0 0% 9%;
+    --muted: 0 0% 96.1%;
+    --muted-foreground: 0 0% 45.1%;
+    --accent: 0 0% 96.1%;
+    --accent-foreground: 0 0% 9%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 89.8%;
+    --input: 0 0% 89.8%;
+    --ring: 0 0% 3.9%;
+    --chart-1: 12 76% 61%;
+    --chart-2: 173 58% 39%;
+    --chart-3: 197 37% 24%;
+    --chart-4: 43 74% 66%;
+    --chart-5: 27 87% 67%;
+    --radius: 0.5rem;
+    --toastify-color-light: #f5f5f5;
+    --toastify-color-dark: #1f2937;
+    --toastify-color-info: #2563eb;
+    --toastify-color-success: #22c55e;
+    --toastify-color-warning: #facc15;
+    --toastify-color-error: #ef4444;
+    --toastify-color-transparent: rgba(255, 255, 255, 0.6);
+    --toastify-font-family: Pop_Regular;
+
+    --toastify-icon-color-info: var(--toastify-color-info);
+    --toastify-icon-color-success: var(--toastify-color-success);
+    --toastify-icon-color-warning: var(--toastify-color-warning);
+    --toastify-icon-color-error: var(--toastify-color-error);
+  }
+  .dark {
+    --background: 0 0% 3.9%;
+    --foreground: 0 0% 98%;
+    --card: 0 0% 3.9%;
+    --card-foreground: 0 0% 98%;
+    --popover: 0 0% 3.9%;
+    --popover-foreground: 0 0% 98%;
+    --primary: 0 0% 98%;
+    --primary-foreground: 0 0% 9%;
+    --secondary: 0 0% 14.9%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 0 0% 14.9%;
+    --muted-foreground: 0 0% 63.9%;
+    --accent: 0 0% 14.9%;
+    --accent-foreground: 0 0% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 14.9%;
+    --input: 0 0% 14.9%;
+    --ring: 0 0% 83.1%;
+    --chart-1: 220 70% 50%;
+    --chart-2: 160 60% 45%;
+    --chart-3: 30 80% 55%;
+    --chart-4: 280 65% 60%;
+    --chart-5: 340 75% 55%;
+  }
+}
+
+@layer base {
+  @font-face {
+    font-family: 'Pop_Bold';
+    src: url(/fonts/Pop_Bold.ttf);
+  }
+}
+
+@layer base {
+  @font-face {
+    font-family: 'Pop_Medium';
+    src: url(/fonts/Pop_Medium.ttf);
+  }
+}
+
+@layer base {
+  @font-face {
+    font-family: 'Pop_Regular';
+    src: url(/fonts/Pop_Regular.ttf);
+  }
+}
+
+@layer base {
+  @font-face {
+    font-family: 'Pop_Light';
+    src: url(/fonts/Pop_Light.ttf);
+  }
+}
+
+@layer base {
+  @font-face {
+    font-family: 'Pop_Thin';
+    src: url(/fonts/Pop_Thin.ttf);
+  }
+}
+
+@layer base {
+  @font-face {
+    font-family: 'Pop_ExtraLight';
+    src: url(/fonts/Pop_ExtraLight.ttf);
+  }
+}
+
+:root {
+  /* === Brand Primary (Rose) === */
+  --color-brand-primary-bg: #fff0f7; /* 50 */
+  --color-brand-primary-text: #5b0f3d; /* 900 */
+  --color-brand-primary-hover: #ff6fb7; /* 400 */
+
+  /* === Brand Accent (Violet) === */
+  --color-brand-accent-bg: #f3f0ff;
+  --color-brand-accent-text: #180a3a;
+  --color-brand-accent-hover: #8869ef;
+
+  /* === Success === */
+  --color-brand-success-bg: #ebf9eb;
+  --color-brand-success-text: #0f4c10;
+  --color-brand-success-hover: #52c452;
+
+  /* === Warning === */
+  --color-brand-warning-bg: #fff9e5;
+  --color-brand-warning-text: #6e5102;
+  --color-brand-warning-hover: #ffd23d;
+
+  /* === Error === */
+  --color-brand-error-bg: #ffedec;
+  --color-brand-error-text: #661e1a;
+  --color-brand-error-hover: #ff5752;
+
+  /* === Info === */
+  --color-brand-info-bg: #e8f3fd;
+  --color-brand-info-text: #102330;
+  --color-brand-info-hover: #499ff3;
+
+  /* === Neutral === */
+  --color-brand-neutral-bg: #f8fafc;
+  --color-brand-neutral-text: #111827;
+  --color-brand-neutral-muted: #6b7280;
+}
+
+.dark {
+  --color-brand-primary-bg: #3a0927; /* 900 */
+  --color-brand-primary-text: #fff0f7; /* 50 */
+  --color-brand-primary-hover: #b7217a; /* 700 */
+
+  /* === Brand Accent === */
+  --color-brand-accent-bg: #180a3a;
+  --color-brand-accent-text: #f3f0ff;
+  --color-brand-accent-hover: #341a7a;
+
+  /* === Success === */
+  --color-brand-success-bg: #0f4c10;
+  --color-brand-success-text: #ebf9eb;
+  --color-brand-success-hover: #3c9e3f;
+
+  /* === Warning === */
+  --color-brand-warning-bg: #6e5102;
+  --color-brand-warning-text: #fff9e5;
+  --color-brand-warning-hover: #dba405;
+
+  /* === Error === */
+  --color-brand-error-bg: #661e1a;
+  --color-brand-error-text: #ffedec;
+  --color-brand-error-hover: #d03a2f;
+
+  /* === Info === */
+  --color-brand-info-bg: #102330;
+  --color-brand-info-text: #e8f3fd;
+  --color-brand-info-hover: #336ea0;
+
+  /* === Neutral === */
+  --color-brand-neutral-bg: #111827;
+  --color-brand-neutral-text: #f8fafc;
+  --color-brand-neutral-muted: #6b7280;
+}
+
+*::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+/*Track.*/
+*::-webkit-scrollbar-track {
+  background: #cff2ff;
+  border-radius: 10px;
+  width: 10px;
+  height: 10px;
+}
+
+/*Cible l'ascenseur lui-même.*/
+*::-webkit-scrollbar-thumb {
+  background: #6b7280;
+  border-radius: 10px;
+  height: 12px;
+  width: 12px;
+}
+
+.hiddenScroll::-webkit-scrollbar {
+  display: none;
+}
+
+.hiddenScroll::-webkit-scrollbar-track {
+  display: none;
+}
+
+.hiddenScroll::-webkit-scrollbar-thumb {
+  display: none;
+}
+/* Buutons*/
+*::-webkit-scrollbar-button {
+  display: none;
+}
+
+/* corners*/
+*::-webkit-scrollbar-corner {
+  display: none;
+}
+
+body {
+  color: var(--color-brand-accent-text);
+  background: var(--color-brand-accent-50);
+  font-family: Pop_Regular, Arial;
+}
+
+/*---break---*/
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0) rotate(45deg);
+  }
+  50% {
+    transform: translateY(-10px) rotate(45deg);
+  }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
